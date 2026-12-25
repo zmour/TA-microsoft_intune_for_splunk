@@ -1,0 +1,61 @@
+{
+    "dependencies": null,
+    "incompatibleApps": null,
+    "info": {
+        "author": [
+            {
+                "company": null,
+                "email": "ali.zemour@gmail.com",
+                "name": "Ali Zemour"
+            }
+        ],
+        "classification": {
+            "categories": [
+                "Security, Fraud & Compliance",
+                "IT Operations"
+            ],
+            "developmentStatus": "Production/Stable",
+            "intendedAudience": "IT Professionals"
+        },
+        "commonInformationModels": {
+            "Change": ">=4.0.0",
+            "Inventory": ">=4.0.0"
+        },
+        "description": "Collects Microsoft Intune data through Microsoft Graph: managed device inventory and compliance (OS, version, compliance state, encryption, jailbreak, last check-in, owner, serial number, stale devices) and Intune audit events (who changed which policy, app or device action), with CIM Change and Inventory mapping. Entra ID app registration, proxy support, secrets stored encrypted.",
+        "id": {
+            "group": null,
+            "name": "TA-microsoft_intune_for_splunk",
+            "version": "1.2.0"
+        },
+        "license": {
+            "name": "Apache License 2.0",
+            "text": "LICENSES/LICENSE.txt",
+            "uri": "https://www.apache.org/licenses/LICENSE-2.0"
+        },
+        "privacyPolicy": {
+            "name": null,
+            "text": null,
+            "uri": null
+        },
+        "releaseDate": null,
+        "releaseNotes": {
+            "name": "README",
+            "text": "README.txt",
+            "uri": null
+        },
+        "title": "Microsoft Intune Add-on for Splunk"
+    },
+    "inputGroups": null,
+    "platformRequirements": null,
+    "schemaVersion": "2.0.0",
+    "supportedDeployments": [
+        "_standalone",
+        "_distributed",
+        "_search_head_clustering"
+    ],
+    "targetWorkloads": [
+        "_search_heads",
+        "_forwarders"
+    ],
+    "tasks": null
+}
