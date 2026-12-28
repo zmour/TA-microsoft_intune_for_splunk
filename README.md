@@ -64,3 +64,17 @@ Apache-2.0. Bundled libraries keep their own license.
 
 - Fixed: the bundled Python libraries now work with both Python 3.9 and Python 3.13. Version 1.2.0 failed to start on Python 3.9.
 - Includes the fix of 1.2.1: the Managed devices input no longer asks Microsoft Graph for the property autopilotEnrolled.
+
+## Screenshots
+
+The values are samples.
+
+![Inputs](.github/screenshots/1_inputs.png)
+
+![New input](.github/screenshots/2_new_input.png)
+
+![Account](.github/screenshots/3_account.png)
+
+![New account](.github/screenshots/4_new_account.png)
+
+![Proxy](.github/screenshots/5_proxy.png)
