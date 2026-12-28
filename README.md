@@ -59,3 +59,8 @@ Release notes
 ## License
 
 Apache-2.0. Bundled libraries keep their own license.
+
+## Release notes 1.2.2
+
+- Fixed: the bundled Python libraries now work with both Python 3.9 and Python 3.13. Version 1.2.0 failed to start on Python 3.9.
+- Includes the fix of 1.2.1: the Managed devices input no longer asks Microsoft Graph for the property autopilotEnrolled.

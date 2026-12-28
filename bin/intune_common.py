@@ -9,7 +9,7 @@ DEVICE_FIELDS = ["id", "deviceName", "userPrincipalName", "userDisplayName", "em
                  "osVersion", "complianceState", "jailBroken", "managementAgent", "managementState", "enrolledDateTime", "lastSyncDateTime",
                  "isEncrypted", "isSupervised", "model", "manufacturer", "serialNumber", "imei", "azureADDeviceId", "azureADRegistered",
                  "deviceEnrollmentType", "deviceRegistrationState", "wiFiMacAddress", "totalStorageSpaceInBytes", "freeStorageSpaceInBytes",
-                 "partnerReportedThreatState", "autopilotEnrolled"]
+                 "partnerReportedThreatState"]
 OVERLAP = 900  # audit events can be published a few minutes late
 
 

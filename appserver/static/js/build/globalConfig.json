@@ -532,7 +532,7 @@
     "meta": {
         "name": "TA-microsoft_intune_for_splunk",
         "restRoot": "TA_microsoft_intune_for_splunk",
-        "version": "1.2.0",
+        "version": "1.2.2",
         "displayName": "Microsoft Intune Add-on for Splunk",
         "schemaVersion": "0.0.10",
         "supportedThemes": [

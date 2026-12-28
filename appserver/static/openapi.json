@@ -2,7 +2,7 @@
     "openapi": "3.0.0",
     "info": {
         "title": "TA-microsoft_intune_for_splunk",
-        "version": "1.2.0",
+        "version": "1.2.2",
         "description": "Microsoft Intune Add-on for Splunk",
         "contact": {
             "name": "Ali Zemour",

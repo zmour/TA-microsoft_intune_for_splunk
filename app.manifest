@@ -25,7 +25,7 @@
         "id": {
             "group": null,
             "name": "TA-microsoft_intune_for_splunk",
-            "version": "1.2.0"
+            "version": "1.2.2"
         },
         "license": {
             "name": "Apache License 2.0",
@@ -40,7 +40,7 @@
         "releaseDate": null,
         "releaseNotes": {
             "name": "README",
-            "text": "README.txt",
+            "text": "README.md",
             "uri": null
         },
         "title": "Microsoft Intune Add-on for Splunk"
